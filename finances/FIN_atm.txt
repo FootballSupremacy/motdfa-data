@@ -1,14 +1,14 @@
 Finances for Atletico_Madrid
 
-Balance    : 4,081,007
-Start      : 3,964,500
+Balance    : 5,947,514
+Start      : 4,081,007
 
 Transfers  : 0
 Wages      : -383,493
-Paper      : 500,000
-Gates      : 0
+Paper      : 1,000,000
+Gates      : 600,000
 Prize      : 0
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0
-Other      : 0
+Other      : 650,000
