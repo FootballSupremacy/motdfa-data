@@ -4,24 +4,24 @@ Current Champions: Manchester United
 
 Pl   Team                      P    W   D   L    GF   GA   GD   Pts Form
 --------------------------------------------------------------------------
-1    Fiorentina               10    6   3   1    12    6    6    21 WWWDLD
-2    Bayer_Leverkusen          9    6   2   1    22   12   10    20 LWWDWW
-3    Ajax                     10    3   6   1    20   14    6    15 WWDWDD
-4    Real_Betis               10    4   3   3    17   17    0    15 LWWDLD
-__________________________________________________________________________
-5    Tottenham_Hotspur        10    4   3   3    19   24   -5    15 DLWDLW
-6    Atletico_Madrid           9    4   2   3    16   15    1    14 LLWWWW
-7    Manchester_United        10    4   1   5    21   19    2    13 WWLLDL
-8    Inter_Milan              10    3   4   3    12   11    1    13 DWLWWD
-__________________________________________________________________________
-9    West_Ham_Utd             10    4   1   5    18   18    0    13 WLDWLL
-10   Sevilla                  10    4   1   5    14   16   -2    13 WLLLWW
-11   Arsenal                  10    3   0   7    17   22   -5     9 LLLLWL
-12   Benfica                  10    0   2   8     9   23  -14     2 LLLLLL
+1    Bayer_Leverkusen         10    7   2   1    24   12   12    23 WWDWWW
+2    Fiorentina               11    6   3   2    13    9    4    21 WWDLDL
+3    Tottenham_Hotspur        11    5   3   3    21   25   -4    18 LWDLWW
+4    Inter_Milan              11    4   4   3    15   12    3    16 WLWWDW
+_____________________________________________________________________________
+5    Sevilla                  11    5   1   5    17   16    1    16 LLLWWW
+6    Ajax                     11    3   6   2    20   16    4    15 WDWDDL
+7    Atletico_Madrid          10    4   3   3    18   17    1    15 LWWWWD
+8    Real_Betis               11    4   3   4    18   19   -1    15 WWDLDL
+---------------------------------------------------------------------------
+9    Manchester_United        11    4   2   5    23   21    2    14 WLLDLD
+10   West_Ham_Utd             11    4   1   6    19   21   -2    13 LDWLLL
+11   Arsenal                  11    4   0   7    20   23   -3    12 LLLWLW
+12   Benfica                  11    0   2   9     9   26  -17     2 LLLLLL
 
+League expanding to 22 clubs next season
 Top four club qualify for Continental Cup
-Bottom four clubs relegated
-
+5th - 8th qualify for Europa Cup
 
 
 
