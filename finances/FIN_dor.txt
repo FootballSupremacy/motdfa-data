@@ -1,12 +1,12 @@
 Finances for Borussia_Dortmund
 
-Balance    : 58,250,131
-Start      : 58,720,083
+Balance    : 58,580,179
+Start      : 58,250,131
 
 Transfers  : 0
 Wages      : -419,952
 Paper      : 0
-Gates      : 0
+Gates      : 800,000
 Prize      : 0
 TV/Sponsor : 0
 Stadium    : 0

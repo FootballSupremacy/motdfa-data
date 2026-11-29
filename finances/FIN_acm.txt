@@ -1,14 +1,14 @@
 Finances for AC_Milan
 
-Balance    : 3,764,898
-Start      : 19,579,238
+Balance    : 4,050,558
+Start      : 3,764,898
 
 Transfers  : 0
 Wages      : -464,340
-Paper      : 500,000
-Gates      : 400,000
+Paper      : 1,000,000
+Gates      : 0
 Prize      : 0
 TV/Sponsor : 0
-Stadium    : -16,000,000
+Stadium    : 0
 Fines      : 0
 Other      : -250,000
