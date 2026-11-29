@@ -8,6 +8,13 @@
     "int_whu.txt"
   ],
   "championship-division": [
+    "ata_nap.txt",
+    "bri_fcp.txt",
+    "cov_acm.txt",
+    "dor_psv.txt",
+    "ein_rom.txt",
+    "mon_spo.txt",
+    "oly_not.txt",
     "spo_not.txt"
   ],
   "conference-division": [
