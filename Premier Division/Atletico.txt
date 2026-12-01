@@ -1,0 +1,21 @@
+Manager Name:  TenHaag
+Division:  Premier Division
+Board Confidence:   56
+Team Identity:  
+Club Sponsors: Nike(Win the League)
+
+STADIUM: Wanda Metropolitano  Stadium Capacity:     15,000
+Stadium Quality: 2(Season Build)
+Stadium Atmosphere:   40 / 100
+Rating: Developing            ESMS HOME BONUS:      +50
+Expansion in Progress: No
+
+FACILITIES:
+Training:       1
+Youth:          3(3wks construction)
+Medical:        1
+Sports Science: 3
+Scouting:       1
+Fan Engagement: 4    
+Commercial:     1
+Global Football Network: 3(2wks construction)
