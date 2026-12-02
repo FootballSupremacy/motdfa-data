@@ -2,20 +2,20 @@ Season 2 Table U21s Development League
 
 Pl   Team                      P    W   D   L    GF   GA   GD   Pts Form
 --------------------------------------------------------------------------
-1    Arsenal_Reserves         14    9   4   1    34   21   13    31 WDWWWD
+1    Arsenal_Reserves         15   10   4   1    36   21   15    34 DWWWDW
 __________________________________________________________________________
-2    Real_Betis_Cantera       14    9   3   2    39   28   11    30 WWWWLD
-3    Man_Utd_U21s             14    8   3   3    29   24    3    27 LWWLWW
-4    Atletico_Madrileno       14    7   2   5    41   30   11    23 LWWLLW
-5    FC_Porto_B               14    6   5   3    36   26   10    23 WLLWWD
-6    Inter_Primavera          14    5   2   7    22   25   -3    16 WDLLDW
-7    Brighton_U21s            14    4   4   6    16   24   -8    16 DLLLWD
-8    Jong_PSV                 14    4   4   6    13   22   -9    16 LWDWLW
-9    West_Ham_Academy         14    3   5   6    22   25   -3    14 DWDLWL
-10   Benfica_B                14    4   1   9    28   36   -8    13 WLLWLL
+2    Real_Betis_Cantera       15   10   3   2    42   28   14    33 WWWLDW
+3    Man_Utd_U21s             15    9   3   3    32   25    7    30 WWLWWW
+4    Atletico_Madrileno       15    8   2   5    45   33   12    26 WWLLWW
+5    FC_Porto_B               15    7   5   3    39   27   12    26 LLWWDW
+6    Brighton_U21s            15    5   4   6    19   26   -7    19 LLLWDW
+7    Inter_Primavera          15    5   2   8    23   28   -5    16 DLLDWL
+8    Jong_PSV                 15    4   4   7    13   24  -11    16 WDWLWL
+9    West_Ham_Academy         15    3   5   7    25   29   -4    14 WDLWLL
+10   Benfica_B                15    4   1  10    28   39  -11    13 LLWLLL
 __________________________________________________________________________
-11   Milan_Futuro             14    2   6   6    15   22   -7    12 LLLDDL
-12   Monaco_II                14    2   3   9    16   32  -16     9 LLLLLL
+11   Milan_Futuro             15    2   6   7    16   25   -9    12 LLDDLL
+12   Monaco_II                15    2   3  10    18   35  -17     9 LLLLLL
 
 Bottom placed 2 clubs drop out League and may seek re-election.
 
