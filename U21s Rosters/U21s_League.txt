@@ -4,7 +4,7 @@ Pl   Team                      P    W   D   L    GF   GA   GD   Pts Form
 --------------------------------------------------------------------------
 1    Arsenal_Reserves         16   11   4   1    37   21   15    37 WWWDWW
 __________________________________________________________________________
-2    Real_Betis_Cantera       15   11   3   2    44   28   16    36 WWLDWW
+2    Real_Betis_Cantera       16   11   3   2    44   28   16    36 WWLDWW
 3    Man_Utd_U21s             16    9   4   3    33   26    7    31 WLWWWD
 4    FC_Porto_B               16    8   5   3    40   27   13    29 LWWDWW
 5    Atletico_Madrileno       16    8   3   5    46   34   12    27 WLLWWD
