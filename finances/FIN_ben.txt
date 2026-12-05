@@ -1,12 +1,12 @@
 Finances for Benfica
 
-Balance    : 100,101,918
-Start      : 99,748,415
+Balance    : 99,655,421
+Start      : 100,101,918
 
 Transfers  : 0
 Wages      : -446,497
 Paper      : 0
-Gates      : 800,000
+Gates      : 0
 Prize      : 0
 TV/Sponsor : 0
 Stadium    : 0

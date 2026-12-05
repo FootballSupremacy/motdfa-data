@@ -1,11 +1,11 @@
 Finances for Tottenham_Hotspur
 
-Balance    : 2,677,464
-Start      : 2,353,903
+Balance    : 2,501,025
+Start      : 2,677,464
 
 Transfers  : 0
 Wages      : -526,439
-Paper      : 1,000,000
+Paper      : 500,000
 Gates      : 0
 Prize      : 0
 TV/Sponsor : 0

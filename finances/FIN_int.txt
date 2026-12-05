@@ -1,12 +1,12 @@
 Finances for Inter_Milan
 
-Balance    : 12,600,986
-Start      : 11,630,934
+Balance    : 12,771,038
+Start      : 12,600,986
 
 Transfers  : 0
 Wages      : -479,948
 Paper      : 1,000,000
-Gates      : 800,000
+Gates      : 0
 Prize      : 0
 TV/Sponsor : 0
 Stadium    : 0
