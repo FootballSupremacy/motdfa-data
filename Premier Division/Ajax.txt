@@ -16,6 +16,6 @@ Youth:          3
 Medical:        1
 Sports Science: 1
 Scouting:       1
-Fan Engagement: 4(2wks construction)    
+Fan Engagement: 4(1wks construction)    
 Commercial:     1
 Global Football Network: 2
