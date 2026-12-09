@@ -1,5 +1,11 @@
 {
   "premier-division": [
+    "aja_atm.txt",
+    "ben_ars.txt",
+    "bet_fio.txt",
+    "int_lev.txt",
+    "toh_man.txt",
+    "whu_sev.txt",
     "whu_toh.txt"
   ],
   "championship-division": [
