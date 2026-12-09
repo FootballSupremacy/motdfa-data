@@ -1,0 +1,21 @@
+Manager Name:  Junior
+Division:  Premier Division
+Board Confidence:   86
+Team Identity: Gegenpress 
+Club Sponsors: New Balance
+
+STADIUM: Bay Arena            Stadium Capacity:     30,000
+Stadium Quality: 2(Season Build)
+Stadium Atmosphere:   27 / 100
+Rating: Quiet                 ESMS HOME BONUS:      +0
+Expansion in Progress: No
+
+FACILITIES:
+Training:       3(3wks construction)
+Youth:          2
+Medical:        2
+Sports Science: 1
+Scouting:       1
+Fan Engagement: 1    
+Commercial:     1
+
