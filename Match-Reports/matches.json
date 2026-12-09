@@ -24,7 +24,13 @@
     "vil_rbl.txt"
   ],
   "u21s-division": [
-    "ypv_ybt.txt"
+    "yar_ybt.txt",
+    "ybr_yam.txt",
+    "yin_ybn.txt",
+    "ymo_ypv.txt",
+    "ymu_yfp.txt",
+    "ypv_ybt.txt",
+    "ywh_yac.txt"
   ],
   "Managers-Trophy": [
     "man_int.txt",
