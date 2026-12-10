@@ -36,7 +36,9 @@
     "spo_acm.txt"
   ],
   "continental-cup": [
-    "rma_sev.txt"
+    "fla_man.txt",
+    "rma_sev.txt",
+    "sev_psg.txt"
   ],
   "U21s-Cup": [
     "ybt_ywh.txt"
