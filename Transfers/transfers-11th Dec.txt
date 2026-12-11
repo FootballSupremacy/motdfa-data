@@ -1,0 +1,33 @@
+Date   Player         Age St Tk Ps Sh Ag Club From                 Club To                   Fee
+------------------------------------------------------------------------------------------------
+Dec 11 K_Mitoma        29  1  2  6 15 16 Brighton                  Club_Brugge               0
+Dec 11 Moise_Kean      27  1  3  6 14 28 Brighton                  Club_Brugge               0
+Dec 11 N_Tresoldi      22  1  2  7 14 22 Club_Brugge               Brighton                  0
+Dec 11 Pape_M_Sarr     24  1  5 14  3 28 Tottenham_Hotspur         Sevilla                   40000000
+Dec 11 S_McTominay     30  1  6 15  6 30 Atletico_Madrid           Olympiacos                0
+Dec 11 M_Perrone       23  1  5 13  3 26 Atletico_Madrid           Olympiacos                0
+Dec 11 Ansu_Fati       24  1  1  5 13 26 Atletico_Madrid           Olympiacos                0
+Dec 11 S_Hezze         24  1  5 13  4 32 Olympiacos                Atletico_Madrid           0
+Dec 11 C_Mouzakitis    19  1  4 13  5 20 Olympiacos                Atletico_Madrid           0
+Dec 11 R_Yaremchuk     30  1  3  4 14 32 Olympiacos                Atletico_Madrid           0
+Dec 11 Yerry_Mina      32  1 13  7  4 34 Cagliari                  LOSC                      0
+Dec 11 M_Salisu        28  1 12  4  1 34 LOSC                      Cagliari                  0
+Dec 11 Kevin_Castano   26  1  6 12  2 32 LOSC                      Cagliari                  0
+Dec 11 Wout_Faes       29  1 12  4  1 36 LOSC                      Feyenoord                 0
+Dec 11 R_Dragusin      25  1 12  5  1 36 LOSC                      Feyenoord                 0
+Dec 11 J_St_Juste      29  1 13  7  4 34 Feyenoord                 LOSC                      0
+Dec 11 Richard_Rios    27  1  6 13  2 34 LOSC                      Manchester_City           0
+Dec 11 R_Ait-Nouri     25  0 13  7  5 24 Manchester_City           LOSC                      0
+Dec 11 Givairo_Read    20  1 13  7  4 34 Feyenoord                 Ajax                      20000000
+Dec 11 A_Moleiro       23  1  1  6 13 20 Villarreal                Ajax                      22000000
+Dec 11 Alysson         20  1  1  6 14 18 Manchester_United         RB_Leipzig                10000000
+Dec 11 C_Baumgartner   26  1  2 14  5 22 RB_Leipzig                Manchester_United         0
+Dec 11 Sten_Steur      19  1  6 14  6 26 Manchester_United         RB_Leipzig                40000000
+Dec 11 C_Lukeba        24  1 14  5  3 37 Tottenham_Hotspur         RB_Leipzig                10000000
+Dec 11 M_Esteve        24  1 12  5  3 34 RB_Leipzig                Tottenham_Hotspur         0
+Dec 11 Emre_Unuvar     19  1  4  5 16 28 Ajax                      Manchester_United         70000000
+Dec 11 Sergino_Dest    26  2 14  6  6 16 Real_Betis                RB_Leipzig                15000000
+Dec 11 B_Barcola       23  1  1  7 15 18 Real_Betis                RB_Leipzig                15000000
+Dec 11 A_Gudmundsson   29  1  3  4 13 36 RB_Leipzig                Real_Betis                0
+Dec 11 J_Bakayoko      23  1  1  6 12 20 RB_Leipzig                Real_Betis                0
+Dec 11 Reece_James     26  0 13  8  6 30 Chelsea                   RB_Leipzig                18000000
