@@ -1,8 +1,11 @@
 CLUB STAFF
 Club Captain:                   
-Director of Football: 
-Assistant Manager: 
-Scouts Level:                    
+Director of Football: 2
+Commercial Manager:   2
+Assistant Manager:    2
+Fitness Coach:        2
+Technical Coach:      2
+Scouts Level:         1           
 
 ACADEMY CLUB STAFF
 
