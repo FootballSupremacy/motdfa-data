@@ -1,9 +1,9 @@
 Finances for Sevilla
 
-Balance    : 190,127,066
+Balance    : 150,127,066
 Start      : 189,794,558
 
-Transfers  : 0
+Transfers  : -40,000,000
 Wages      : -417,492
 Paper      : 500,000
 Gates      : 600,000
