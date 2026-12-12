@@ -1,11 +1,11 @@
 Finances for West_Ham_Utd
 
-Balance    : 74,209,942
-Start      : 73,852,922
+Balance    : 75,066,962
+Start      : 74,209,942
 
 Transfers  : 0
 Wages      : -392,980
-Paper      : 500,000
+Paper      : 1,000,000
 Gates      : 400,000
 Prize      : 0
 TV/Sponsor : 0

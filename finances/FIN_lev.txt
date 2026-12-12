@@ -1,11 +1,11 @@
 Finances for Bayer_Leverkusen
 
-Balance    : 108,792,790
-Start      : 107,743,054
+Balance    : 110,342,526
+Start      : 108,792,790
 
 Transfers  : 0
 Wages      : -450,264
-Paper      : 500,000
+Paper      : 1,000,000
 Gates      : 1,200,000
 Prize      : 0
 TV/Sponsor : 0
