@@ -11,7 +11,7 @@ Rating: Quiet                 ESMS HOME BONUS:      +0
 Expansion in Progress: No
 
 FACILITIES:
-Training:       3(3wks construction)
+Training:       3(2wks construction)
 Youth:          2
 Medical:        2
 Sports Science: 1

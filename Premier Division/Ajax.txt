@@ -1,7 +1,7 @@
 Manager Name:  Van Basten
 Division:  Premier Division
 Board Confidence:   56
-Club Ownership: Yiuth Focused Owner
+Club Ownership: Youth Focused Owner
 Team Identity:  
 
 STADIUM: Amsterdam Arena     Stadium Capacity:     25,000
@@ -16,6 +16,6 @@ Youth:          3
 Medical:        1
 Sports Science: 1
 Scouting:       1
-Fan Engagement: 4(1wks construction)    
+Fan Engagement: 4    
 Commercial:     1
 Global Football Network: 2
