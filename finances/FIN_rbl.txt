@@ -1,0 +1,14 @@
+Finances for RB_Leipzig
+
+Balance    : 42,038,164
+Start      : 150,266,029
+
+Transfers  : -108,000,000
+Wages      : -227,865
+Paper      : 0
+Gates      : 0
+Prize      : 0
+TV/Sponsor : 0
+Stadium    : 0
+Fines      : 0
+Other      : 0
