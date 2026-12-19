@@ -2,19 +2,20 @@ Season 2 Table U21s Development League
 
 Pl   Team                      P    W   D   L    GF   GA   GD   Pts Form
 --------------------------------------------------------------------------
-1    Arsenal_Reserves         19   12   5   2    42   26   16    41 DWWLDW
+1    Real_Betis_Cantera       20   12   5   3    53   36   17    41 WWWDLD
 __________________________________________________________________________
-2    Real_Betis_Cantera       19   12   4   3    52   35   17    40 DWWWDL
-3    Man_Utd_U21s             19   11   4   4    38   31    7    37 WWDWWL
-4    FC_Porto_B               19    9   5   5    44   33   11    32 DWWLLW
-5    Atletico_Madrileno       19    8   3   8    48   45    3    27 WWDLLL
-6    Inter_Primavera          19    8   3   8    31   30    1    27 WLWWDW
-7    Brighton_U21s            19    7   5   7    23   30   -7    26 DWLWWD
-8    Jong_PSV                 19    6   5   8    19   28   -9    23 WLLWDW
-9    West_Ham_Academy         19    5   5   9    32   31    1    20 LLLWDW
-10   Benfica_B                19    5   2  12    37   45   -8    17 LLDLWL
-11   Milan_Futuro             19    2   7  10    17   30  -13    13 LLLLLD
-12   Monaco_II                19    2   5  12    20   43  -23    11 LLDLDL
+2    Arsenal_Reserves         20   12   5   3    43   29   14    41 WWLDWL
+3    Man_Utd_U21s             20   12   4   4    41   32    9    40 WDWWLW
+4    FC_Porto_B               20   10   5   5    48   35   13    35 WWLLWW
+5    Brighton_U21s            20    8   5   7    25   30   -5    29 WLWWDW
+6    Atletico_Madrileno       20    8   4   8    49   46    3    28 WDLLLD
+7    Inter_Primavera          20    8   3   9    31   31    0    27 LWWDWL
+8    Jong_PSV                 20    6   5   9    21   32  -11    23 LLWDWL
+9    West_Ham_Academy         20    5   5  10    32   33   -1    20 LLWDWL
+10   Benfica_B                20    6   2  12    39   46   -7    20 LDLWLW
+--------------------------------------------------------------------------
+11   Monaco_II                20    3   5  12    21   43  -22    14 LDLDLW - will not be seeking re-election
+12   Milan_Futuro             20    2   7  11    18   32  -14    13 LLLLDL
 
 Bottom placed 2 clubs drop out League and may seek re-election.
 
