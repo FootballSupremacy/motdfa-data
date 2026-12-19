@@ -1,7 +1,9 @@
 CLUB STAFF
 Club Captain:                   
-Director of Football: 
-Assistant Manager: 
+Director of Football: Level 2(Ralf Rangnick)
+Assistant Manager: Level 2(Stefan Buck)
+Fitness Coach: Level 2(Ruwen Faler)
+Technical Coach: Level 2(Cristian Fiel)
 Scouts Level:                    
 
 ACADEMY CLUB STAFF
