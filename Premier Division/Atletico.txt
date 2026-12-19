@@ -12,7 +12,7 @@ Expansion in Progress: No
 
 FACILITIES:
 Training:       1
-Youth:          3(1wks construction)
+Youth:          3
 Medical:        1
 Sports Science: 3
 Scouting:       1
