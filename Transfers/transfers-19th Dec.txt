@@ -1,0 +1,47 @@
+Date   Player         Age St Tk Ps Sh Ag Club From                 Club To                   Fee
+------------------------------------------------------------------------------------------------
+Dec 19 Ederson         27  1  7 15  6 32 Boca_Juniors              Ajax                      45000000
+Dec 19 Jan_Virgili     20  1  2  7 13 22 Club_Brugge               Manchester_United         30000000
+Dec 19 S_Blopa         19  1 11  4  4 18 Sporting_CP               Manchester_United         40000000
+Dec 19 C_Mosquera      22  2 14  5  1 36 Arsenal                   Manchester_United         0
+Dec 19 B_Guimaraes     29  1  6 15  7 30 Manchester_United         Arsenal                   0
+Dec 19 J_Byfield       18  1 13  5  2 36 Tottenham_Youth           Mam_Utd_Youth             25000000
+Dec 19 Cayon_Hanson    17  1 13  5  1 34 Tottenham_Youth           Mam_Utd_Youth             25000000
+Dec 19 D_Cornelius     28  0 11  5  1 31 Olympique_Marseille       Foreign_Club              10000000
+Dec 19 U_Garcia        30  0 11  5  3 27 Olympique_Marseille       Foreign_Club              10000000
+Dec 19 Alexi_Koum      20  1 11  5  2 22 Olympique_Marseille       Foreign_Club              10000000
+Dec 19 Neal_Maupay     30  0  1  4 11 32 Olympique_Marseille       Foreign_Club              10000000
+Dec 19 F_Moumbagna     26  0  1  4 11 31 Olympique_Marseille       Foreign_Club              10000000
+Dec 19 Hugo_Ekitike    24  0  1  5 14 22 Liverpool                 Olympique_Marseille       0
+Dec 19 Igor_Paixao     26  0  1  7 14 22 Olympique_Marseille       Liverpool                 0
+Dec 19 P_E_Hojbjerg    31  0  7 14  4 32 Olympique_Marseille       Tottenham_Hotspur         0
+Dec 19 G_Kondogbia     33  0  8 13  4 33 Olympique_Marseille       Tottenham_Hotspur         0
+Dec 19 Kees_Smit       21  1  5 14  6 26 Tottenham_Hotspur         Olympique_Marseille       0
+Dec 19 Lamine_Camara   23  1  6 15  6 28 Tottenham_Hotspur         Olympique_Marseille       20000000
+Dec 19 Nayef_Aguerd    30  0 14  6  2 30 Olympique_Marseille       Napoli                    40000000
+Dec 19 Timothy_Weah    26  0 12  8  7 24 Olympique_Marseille       RB_Leipzig                15000000
+Dec 19 J_de_Lange      28 13  0  1  0 27 Olympique_Marseille       RB_Leipzig                15000000
+Dec 19 Joey_Veerman    27  1  4 13  4 36 RB_Leipzig                Atalanta                  0
+Dec 19 I_Sangare       29  1  6 13  3 38 Atalanta                  RB_Leipzig                0
+Dec 19 E_Barrenechea   25  1  6 13  3 36 Benfica                   RB_Leipzig                20000000
+Dec 19 Jorrel_Hato     21  1 13  6  6 16 PSV_Eindhoven             RB_Leipzig                20000000
+Dec 19 Ridle_Baku      28  1 11  5  4 17 RB_Leipzig                Foreign_Club              10000000
+Dec 19 Willi_Orban     33  1 11  5  1 36 RB_Leipzig                Foreign_Club              10000000
+Dec 19 Guus_Til        28  1  2 11  5 22 RB_Leipzig                Foreign_Club              10000000
+Dec 19 L_Bergvall      21  1  6 16  6 26 Tottenham_Hotspur         Portsmouth                15000000
+Dec 19 John_Swift      31  1  3 14  6 28 Portsmouth                Tottenham_Hotspur         0
+Dec 19 Brian_Brobbey   25  1  3  7 14 30 Tottenham_Hotspur         Portsmouth                0
+Dec 19 Josh_Murphy     31  1  2  7 13 22 Portsmouth                Tottenham_Hotspur         0
+Dec 19 J_Meghoma       20  1 12  5  2 34 Portsmouth                Tottenham_Hotspur0
+Dec 19 Madiodio_Dia    22  1 11  5  2 34 Portsmouth                Foreign_Club              10000000
+DeC 19 Michael_Ani     20  1 11  4  2 34 Portsmouth                Foreign_Club              10000000
+Dec 19 K_Anderson      31  1  3 12  6 28 Portsmouth                Foreign_Club              15000000
+Dec 19 Franco_Umeh     21  1  2  5 11 22 Portsmouth                Foreign_Club              10000000
+Dec 19 Harvey_Blair    23  1  2  5 11 22 Portsmouth                Foreign_Club              10000000
+Dec 19 Tyrese_Shade    26  1  2  5 12 22 Portsmouth                Foreign_Club              15000000
+
+
+
+
+
+
