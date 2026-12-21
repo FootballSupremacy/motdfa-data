@@ -1,14 +1,14 @@
 Finances for AS_Monaco
 
-Balance    : 8,560,311
-Start      : 7,360,364
+Balance    : 30,614,766
+Start      : 8,560,311
 
 Transfers  : 0
-Wages      : -450,053
+Wages      : -445,545
 Paper      : 1,000,000
-Gates      : 800,000
-Prize      : 0
+Gates      : 3,000,000
+Prize      : 18,500,000
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0
-Other      : -150,000
+Other      : 0

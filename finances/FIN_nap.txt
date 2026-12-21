@@ -1,14 +1,14 @@
 Finances for Napoli
 
-Balance    : 109,271,510
-Start      : 117,652,863
+Balance    : 110,289,754
+Start      : 109,271,510
 
 Transfers  : 0
-Wages      : -431,353
+Wages      : -481,756
 Paper      : 1,000,000
-Gates      : 0
-Prize      : 0
+Gates      : 4,000,000
+Prize      : 13,500,000
 TV/Sponsor : 0
-Stadium    : -9,000,000
+Stadium    : -17,000,000
 Fines      : 0
-Other      : 50,000
+Other      : 0

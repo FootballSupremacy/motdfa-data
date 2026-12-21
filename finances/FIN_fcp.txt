@@ -1,14 +1,14 @@
 Finances for FC_Porto
 
-Balance    : 77,241,284
-Start      : 81,185,430
+Balance    : 103,690,106
+Start      : 77,241,284
 
 Transfers  : 0
-Wages      : -544,146
+Wages      : -551,178
 Paper      : 1,000,000
-Gates      : 0
-Prize      : 0
+Gates      : 7,000,000
+Prize      : 19,000,000
 TV/Sponsor : 0
-Stadium    : -4,000,000
+Stadium    : 0
 Fines      : 0
-Other      : -400,000
+Other      : 0

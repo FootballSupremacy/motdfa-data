@@ -1,14 +1,14 @@
 Finances for Eintracht_Frankfurt
 
-Balance    : 53,214,937
-Start      : 52,328,700
+Balance    : 62,770,602
+Start      : 53,214,937
 
 Transfers  : 0
-Wages      : -363,763
+Wages      : -444,335
 Paper      : 1,000,000
-Gates      : 400,000
-Prize      : 0
+Gates      : 2,000,000
+Prize      : 16,000,000
 TV/Sponsor : 0
-Stadium    : 0
+Stadium    : -9,000,000
 Fines      : 0
-Other      : -150,000
+Other      : 0
