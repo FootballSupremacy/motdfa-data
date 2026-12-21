@@ -1,0 +1,23 @@
+Manager Name:  VAN BASTEN
+Division:  Premier Division
+Board Confidence:   50
+Club Ownership:
+Team Identity:  
+
+STADIUM: Westfalenstadion     Stadium Capacity:     20,000
+Stadium Quality: 2(Season Build)
+Stadium Atmosphere:   20 / 100
+Rating:  Quiet                ESMS HOME BONUS:      +0
+Expansion in Progress: No
+
+FACILITIES:
+Training:       2
+Youth:          4
+Medical:        1
+Sports Science: 1
+Medical:        1
+Scouting:       2
+Fan Engagement: 2    
+Commercial:     1
+Global Football Network: 1
+
