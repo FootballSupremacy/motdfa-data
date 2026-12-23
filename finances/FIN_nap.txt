@@ -1,9 +1,9 @@
 Finances for Napoli
 
-Balance    : 110,289,754
+Balance    : 150,289,754
 Start      : 109,271,510
 
-Transfers  : 0
+Transfers  : 40,000,000
 Wages      : -481,756
 Paper      : 1,000,000
 Gates      : 4,000,000

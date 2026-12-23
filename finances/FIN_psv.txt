@@ -1,9 +1,9 @@
 Finances for PSV_Eindhoven
 
-Balance    : 30,935,040
+Balance    : 50,935,040
 Start      : 8,823,683
 
-Transfers  : 0
+Transfers  : 20,000,000
 Wages      : -388,643
 Paper      : 1,000,000
 Gates      : 4,000,000

@@ -1,12 +1,12 @@
 Finances for Villarreal
 
-Balance    : 36,683,841
-Start      : 10,462,579
+Balance    : 71,258,479
+Start      : 71,258,479
 
-Transfers  : 25,000,000
-Wages      : -328,738
-Paper      : 750,000
-Gates      : 800,000
+Transfers  : 0
+Wages      : 0
+Paper      : 0
+Gates      : 0
 Prize      : 0
 TV/Sponsor : 0
 Stadium    : 0

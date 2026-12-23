@@ -1,0 +1,14 @@
+Finances for Club_Brugge
+
+Balance    : 79,257,752
+Start      : 48,957,752
+
+Transfers  : 30,000,000
+Wages      : 0
+Paper      : 0
+Gates      : 300,000
+Prize      : 0
+TV/Sponsor : 0
+Stadium    : 0
+Fines      : 0
+Other      : 0

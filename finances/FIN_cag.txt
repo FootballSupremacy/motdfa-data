@@ -1,0 +1,14 @@
+Finances for Cagliari
+
+Balance    : 49,835,267
+Start      : 49,535,267
+
+Transfers  : 0
+Wages      : 0
+Paper      : 0
+Gates      : 300,000
+Prize      : 0
+TV/Sponsor : 0
+Stadium    : 0
+Fines      : 0
+Other      : 0
