@@ -1,12 +1,12 @@
 Finances for Arsenal
 
-Balance    : 83,249,012
+Balance    : 82,849,012
 Start      : 83,551,885
 
 Transfers  : 0
 Wages      : -452,873
 Paper      : 0
-Gates      : 400,000
+Gates      : 0
 Prize      : 0
 TV/Sponsor : 0
 Stadium    : 0

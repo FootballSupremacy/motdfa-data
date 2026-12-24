@@ -1,12 +1,12 @@
 Finances for Sevilla
 
-Balance    : 150,359,574
+Balance    : 150,959,574
 Start      : 150,127,066
 
 Transfers  : 0
 Wages      : -417,492
 Paper      : 1,000,000
-Gates      : 0
+Gates      : 600,000
 Prize      : 0
 TV/Sponsor : 0
 Stadium    : 0
