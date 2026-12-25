@@ -1,0 +1,21 @@
+Manager Name:  LUIS ENRIQUE
+Division:  Premier Division
+Board Confidence:   63
+Club Ownership:
+Team Identity:  Tiki Taka Football
+
+STADIUM: Stadio Artemi Ranchi     Stadium Capacity:     20,000
+Stadium Quality: 2(Season Build)
+Stadium Atmosphere:   20 / 100
+Rating:  Quiet                    ESMS HOME BONUS:      +0
+Expansion in Progress: No
+
+FACILITIES:
+Training:       3
+Youth:          3
+Medical:        1
+Sports Science: 1
+Scouting:       2
+Fan Engagement: 2    
+Commercial:     1
+
