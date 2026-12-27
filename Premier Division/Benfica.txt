@@ -1,0 +1,23 @@
+Manager Name:  COLINW
+Division:  Premier Division
+Board Confidence:   50
+Club Ownership: Sustainable Owner
+Team Identity:  High Pressing
+
+STADIUM: Estadio de Luz     Stadium Capacity: 20,000
+Stadium Quality: 2(Season Build)
+Stadium Atmosphere:   31 / 100
+Rating:  Developing         ESMS HOME BONUS:  +50
+Expansion in Progress: No
+
+FACILITIES:
+Training:       2
+Youth:          2
+Academy Residence: 2
+Medical:        1
+Sports Science: 1
+Scouting:       1
+Fan Engagement: 2    
+Commercial:     2
+Global Football Network: 1
+
