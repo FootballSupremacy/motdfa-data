@@ -4,10 +4,10 @@ Board Confidence:   50
 Club Ownership: 
 Team Identity:  
 
-STADIUM: Red Bull Arena                Stadium Capacity:     10,000
+STADIUM: Red Bull Arena          Stadium Capacity:     10,000
 Stadium Quality: 1
 Stadium Atmosphere:   20 / 100
-Rating: Quiet                          ESMS HOME BONUS:      +0
+Rating: Quiet                    ESMS HOME BONUS:      +0
 Expansion in Progress: No
 
 FACILITIES:
