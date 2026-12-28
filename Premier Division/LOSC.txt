@@ -5,7 +5,7 @@ Club Ownership:
 Team Identity:  
 
 STADIUM: Stade Pierre-Mauroy     Stadium Capacity:     10,000
-(+10000 seats - 4wk build)
+(+10000 seats - 2wk build)
 Stadium Quality: 1
 Stadium Atmosphere:   20 / 100
 Rating: Quiet                    ESMS HOME BONUS:      +0
@@ -16,7 +16,7 @@ Training:       2
 Youth:          2
 Medical:        1
 Scouting:       1
-Sports Science: 2(1wk build)
-Fan Engagement: 2(1wk build)    
+Sports Science: 2
+Fan Engagement: 2   
 Commercial:     1
 
