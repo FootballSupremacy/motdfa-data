@@ -4,10 +4,10 @@ Board Confidence:   50
 Club Ownership: 
 Team Identity:  
 
-STADIUM: Fratton Park            Stadium Capacity:     10,000
+STADIUM: Fratton Park        Stadium Capacity:     10,000
 Stadium Quality: 1
 Stadium Atmosphere:   20 / 100
-Rating: Quiet                    ESMS HOME BONUS:      +0
+Rating: Quiet                ESMS HOME BONUS:      +0
 Expansion in Progress: No
 
 FACILITIES:
@@ -15,6 +15,7 @@ Training:       1
 Youth:          1
 Medical:        1
 Scouting:       1
-Fan Engagement: 1    
+Fan Engagement: 2(1wk construction)    
 Commercial:     1
+Global Football Network:  2(2wks construction)
 
