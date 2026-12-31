@@ -1,9 +1,9 @@
 Finances for Atalanta
 
-Balance    : 169,903,063
+Balance    : 189,903,063
 Start      : 155,362,040
 
-Transfers  : 0
+Transfers  : 20,000,000
 Wages      : -458,977
 Paper      : 0
 Gates      : 2,000,000
