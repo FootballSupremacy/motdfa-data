@@ -4,18 +4,19 @@ Pl   Team                      P    W   D   L    GF   GA   GD   Pts Form
 --------------------------------------------------------------------------
 1    Real_Betis_Cantera       22   13   6   3    59   37   22    45 WDLDDW - Champions
 __________________________________________________________________________
-2    Arsenal_Reserves         22   12   5   5    45   33   12    41 LDWLLL
-3    Man_Utd_U21s             22   13   5   4    44   33   11    44 WWLWDW
+2    Man_Utd_U21s             22   13   5   4    44   33   11    44 WWLWDW
+3    Arsenal_Reserves         22   12   5   5    45   33   12    41 LDWLLL
 4    FC_Porto_B               22   11   6   5    51   37   14    39 LLWWDW
-5    Atletico_Madrileno       22    9   5   8    54   50    4    32 LLLDWD
-6    Inter_Primavera          22    9   4   9    36   35    1    31 WDWLWD
 5    Brighton_U21s            22    9   6   7    27   31   -4    33 WWDWDW
+6    Atletico_Madrileno       22    9   5   8    54   50    4    32 LLLDWD
+7    Inter_Primavera          22    9   4   9    36   35    1    31 WDWLWD
 8    Jong_PSV                 22    7   6   9    23   32   -9    27 WDWLWD
 9    West_Ham_Academy         22    6   6  10    34   34    0    24 WDWLWD
 10   Benfica_B                22    6   2  14    40   50  -10    20 LWLWLL
 __________________________________________________________________________
 11   Monaco_II                22    3   5  14    23   47  -24    14 LDLWLL - Relegated
 12   Milan_Futuro             22    2   7  13    18   39  -21    13 LLDLLL - Relegated
+
 
 Bottom placed 2 clubs drop out League and may seek re-election.
 
