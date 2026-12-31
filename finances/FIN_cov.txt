@@ -1,14 +1,14 @@
 Finances for Coventry_City
 
-Balance    : 43,476,166
-Start      : 23,856,310
+Balance    : 42,946,022
+Start      : 43,476,166
 
 Transfers  : 0
 Wages      : -380,144
 Paper      : 0
-Gates      : 2,000,000
-Prize      : 18,000,000
+Gates      : 0
+Prize      : 0
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0
-Other      : 0
+Other      : -150,000

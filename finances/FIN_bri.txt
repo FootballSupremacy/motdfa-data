@@ -1,13 +1,13 @@
 Finances for Brighton
 
-Balance    : 22,135,416
-Start      : 5,634,413
+Balance    : 27,636,419
+Start      : 22,135,416
 
 Transfers  : 0
 Wages      : -498,997
-Paper      : 1,000,000
-Gates      : 2,000,000
-Prize      : 14,000,000
+Paper      : 0
+Gates      : 0
+Prize      : 6,000,000
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0

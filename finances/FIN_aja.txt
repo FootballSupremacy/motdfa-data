@@ -1,14 +1,14 @@
 Finances for Ajax
 
-Balance    : 138,027,314
-Start      : 122,580,898
+Balance    : 176,968,818
+Start      : 138,027,314
 
-Transfers  : 15,000,000
-Wages      : -403,584
-Paper      : 1,000,000
+Transfers  : 0
+Wages      : -458,496
+Paper      : 750,000
 Gates      : 0
-Prize      : 0
+Prize      : 37,500,000
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0
-Other      : -150,000
+Other      : 1,150,000

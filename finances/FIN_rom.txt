@@ -1,14 +1,14 @@
 Finances for Roma
 
-Balance    : 147,316,914
-Start      : 124,779,998
+Balance    : 146,803,830
+Start      : 147,316,914
 
 Transfers  : 0
 Wages      : -463,084
-Paper      : 1,000,000
-Gates      : 2,000,000
-Prize      : 20,000,000
+Paper      : 0
+Gates      : 0
+Prize      : 0
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0
-Other      : 0
+Other      : -50,000

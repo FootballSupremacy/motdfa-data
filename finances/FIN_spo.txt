@@ -1,14 +1,14 @@
 Finances for Sporting_CP
 
-Balance    : 181,634,992
-Start      : 99,135,608
+Balance    : 183,757,471
+Start      : 181,634,992
 
-Transfers  : 60,000,000
-Wages      : -500,616
-Paper      : 1,000,000
-Gates      : 4,000,000
-Prize      : 18,000,000
+Transfers  : 0
+Wages      : -477,521
+Paper      : 0
+Gates      : 0
+Prize      : 2,500,000
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0
-Other      : 0
+Other      : 100,000

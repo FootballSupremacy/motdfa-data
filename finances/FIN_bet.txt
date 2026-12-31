@@ -1,13 +1,13 @@
 Finances for Real_Betis
 
-Balance    : 38,996,447
-Start      : 37,995,315
+Balance    : 78,504,566
+Start      : 37,743,607
 
 Transfers  : 0
-Wages      : -601,708
+Wages      : -589,041
 Paper      : 0
-Gates      : 1,252,840
-Prize      : 0
+Gates      : 0
+Prize      : 41,000,000
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0

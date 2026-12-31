@@ -1,14 +1,14 @@
 Finances for Nottingham_Forest
 
-Balance    : 12,607,335
-Start      : -11,433,762
+Balance    : 12,048,432
+Start      : 12,607,335
 
 Transfers  : 0
 Wages      : -458,903
-Paper      : 1,000,000
-Gates      : 4,000,000
-Prize      : 19,500,000
+Paper      : 0
+Gates      : 0
+Prize      : 0
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0
-Other      : 0
+Other      : -100,000

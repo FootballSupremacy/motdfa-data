@@ -1,14 +1,14 @@
 Finances for Fiorentina
 
-Balance    : 33,026,553
-Start      : 32,616,770
+Balance    : 73,848,642
+Start      : 33,826,553
 
 Transfers  : 0
-Wages      : -440,217
-Paper      : 1,000,000
-Gates      : 0
-Prize      : 0
+Wages      : -427,911
+Paper      : 750,000
+Gates      : 800,000
+Prize      : 39,000,000
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0
-Other      : -150,000
+Other      : -100,000

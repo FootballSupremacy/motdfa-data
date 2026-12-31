@@ -1,14 +1,14 @@
 Finances for Manchester_United
 
-Balance    : 91,243,063
-Start      : 216,573,239
+Balance    : 187,551,135
+Start      : 91,243,063
 
-Transfers  : -120,000,000
-Wages      : -480,176
-Paper      : 1,000,000
+Transfers  : 0
+Wages      : -491,928
+Paper      : 750,000
 Gates      : 1,000,000
-Prize      : 0
+Prize      : 94,000,000
 TV/Sponsor : 0
-Stadium    : -8,000,000
+Stadium    : 0
 Fines      : 0
-Other      : 1,150,000
+Other      : 1,050,000

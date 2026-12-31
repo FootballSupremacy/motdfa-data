@@ -1,14 +1,14 @@
 Finances for PSV_Eindhoven
 
-Balance    : 60,935,040
-Start      : 8,823,683
+Balance    : 63,668,891
+Start      : 60,935,040
 
-Transfers  : 30,000,000
-Wages      : -388,643
-Paper      : 1,000,000
-Gates      : 4,000,000
-Prize      : 17,500,000
+Transfers  : 0
+Wages      : -366,149
+Paper      : 0
+Gates      : 0
+Prize      : 3,000,000
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0
-Other      : 0
+Other      : 100,000

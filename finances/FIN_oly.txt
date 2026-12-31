@@ -1,14 +1,14 @@
 Finances for Olympiacos
 
-Balance    : 127,335,934
-Start      : 90,209,365
+Balance    : 126,531,547
+Start      : 127,335,934
 
-Transfers  : 20,000,000
-Wages      : -373,431
-Paper      : 1,000,000
-Gates      : 2,000,000
-Prize      : 14,500,000
+Transfers  : 0
+Wages      : -354,387
+Paper      : 0
+Gates      : 0
+Prize      : 0
 TV/Sponsor : 0
 Stadium    : 0
 Fines      : 0
-Other      : 0
+Other      : -450,000
