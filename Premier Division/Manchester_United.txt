@@ -1,0 +1,23 @@
+Manager Name: STOCKO74
+Division:  Premier Division
+Board Confidence:  55
+Club Ownership: Sustainable Owner Top Four Finish
+Team Identity:  
+
+STADIUM: Old Trafford         Stadium Capacity:     25,000
+(+10000 seats - 3wks build)
+Stadium Quality: 2
+Stadium Atmosphere:   57 / 100
+Rating:  Good                 ESMS HOME BONUS:      +100
+Expansion in Progress: Yes
+
+FACILITIES:
+Training:       3
+Youth:          5
+Medical:        2(1wk construction)
+Sports Science: 1
+Scouting:       2(2wks construction)
+Fan Engagement: 5    
+Commercial:     3
+Global Football Network: 4
+
