@@ -1,27 +1,39 @@
 PREMIER DIVISION TABLE
 
-Current Champions: Manchester United
+Season 1 Champions: Manchester United
+Season 2.0 Champions: Sevilla FC
 
 Pl   Team                      P    W   D   L    GF   GA   GD   Pts Form
 --------------------------------------------------------------------------
-1    Sevilla                  22   12   4   6    48   24   24    40 WWWWWD - Champions
-2    Fiorentina               22   11   4   7    30   27    3    37 LLWLLW - Continental Cup
-3    Inter_Milan              22   10   6   6    37   29    8    36 LWWWWL - Continental Cup
-4    Ajax                     22    8   9   5    38   29    9    33 WLLDWW - Continental Cup
+1    AC_Milan                  0    0   0   0     0    0    0     0 ------
+2    Arsenal                   0    0   0   0     0    0    0     0 ------
+3    ACF_Fiorentina            0    0   0   0     0    0    0     0 ------
+4    Atletico_Madrid           0    0   0   0     0    0    0     0 ------
 __________________________________________________________________________
-5    Atletico_Madrid          22    9   6   7    48   41    7    33 LWDWLL - Europa Cup
-6    Manchester_United        22    9   6   7    38   35    3    33 LWDDWW - Europa Cup 
-7    West_Ham_Utd             22    9   3  10    35   45  -10    30 WWDLWW - Europa Cup
-8    Arsenal                  22    9   2  11    41   36    5    29 DWLWLL - Europa Cup
+5    AS_Roma                   0    0   0   0     0    0    0     0 ------
+6    Bayer_Leverkusen          0    0   0   0     0    0    0     0 ------
+7    Benfica                   0    0   0   0     0    0    0     0 ------
+8    Borussia_Dortmund         0    0   0   0     0    0    0     0 ------
 __________________________________________________________________________
-9    Bayer_Leverkusen         22    8   5   9    38   41   -3    29 DDWLLL
-10   Tottenham_Hotspur        22    8   5   9    40   56  -16    29 LLLLLW
-11   Real_Betis               22    4   6  12    26   41  -15    18 LLDDLL
-12   Benfica                  22    4   6  12    25   40  -15    18 WDLLWD
+9    Brighton                  0    0   0   0     0    0    0     0 ------
+10   Chelsea                   0    0   0   0     0    0    0     0 ------
+11   Como_1907                 0    0   0   0     0    0    0     0 ------
+12   Eintracht_Frankfurt       0    0   0   0     0    0    0     0 ------
+13   FC_Porto                  0    0   0   0     0    0    0     0 ------
+14   Internazionale            0    0   0   0     0    0    0     0 ------
+15   LOSC                      0    0   0   0     0    0    0     0 ------
+16   Manchester_United         0    0   0   0     0    0    0     0 ------
+17   Napoli                    0    0   0   0     0    0    0     0 ------
+18   Nottingham_Forest         0    0   0   0     0    0    0     0 ------
+__________________________________________________________________________
+19   Olympique_Marseille       0    0   0   0     0    0    0     0 ------
+20   Portsmouth                0    0   0   0     0    0    0     0 ------
+21   RB_Leipzig                0    0   0   0     0    0    0     0 ------
+22   Sevilla                   0    0   0   0     0    0    0     0 ------
 
-League expanding to 22 clubs next season
 Top four club qualify for Continental Cup
 5th - 8th qualify for Europa Cup
+Bottom 4 clubs relegated to Championship, Managers will have to find new clubs 
 
 
 
