@@ -1,0 +1,6 @@
+Name         Age Nat St Tk Ps Sh Ag KAb TAb PAb SAb Gam Sub  Min Mom Sav Con Ktk Kps Sht Gls Ass  DP Inj Sus Fit
+----------------------------------------------------------------------------------------------------------------
+K_Bezahaf     19 fra  1 11  5  2 20   0   0   0   0   0   0    0   0   0   0   0   0   0   0   0   0   0   0 100
+N_Kamissoko   19 fra  1  6 11  4 22   0   0   0   0   0   0    0   0   0   0   0   0   0   0   0   0   0   0 100
+T_Mmadi       19 fra  1  2  6 11 19   0   0   0   0   0   0    0   0   0   0   0   0   0   0   0   0   0   0 100
+K_Abdallah    20 fra  1  2  6 11 20   0   0   0   0   0   0    0   0   0   0   0   0   0   0   0   0   0   0 100
