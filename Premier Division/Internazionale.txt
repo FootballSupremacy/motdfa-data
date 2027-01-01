@@ -1,0 +1,22 @@
+Manager Name: ROBSON
+Division:  Premier Division
+Board Confidence:  55
+Club Ownership: Sustainable Owner Top Half Finish
+Team Identity:  
+
+STADIUM: San Siro Stadium     Stadium Capacity:     20,000
+Stadium Quality: 2
+Stadium Atmosphere:   20 / 100
+Rating:  Quiet                ESMS HOME BONUS:      +0
+Expansion in Progress: No
+
+FACILITIES:
+Training:       2
+Youth:          3
+Academy Residence: 2
+Medical:        1
+Sports Science: 1
+Scouting:       1
+Fan Engagement: 1    
+Commercial:     1
+
