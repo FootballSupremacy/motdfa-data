@@ -1,0 +1,33 @@
+PREMIER DIVISION TABLE
+
+Current Champions: Manchester United
+
+Pl   Team                      P    W   D   L    GF   GA   GD   Pts Form
+--------------------------------------------------------------------------
+1    Sevilla                  22   12   4   6    48   24   24    40 WWWWWD - Champions
+2    Fiorentina               22   11   4   7    30   27    3    37 LLWLLW - Continental Cup
+3    Inter_Milan              22   10   6   6    37   29    8    36 LWWWWL - Continental Cup
+4    Ajax                     22    8   9   5    38   29    9    33 WLLDWW - Continental Cup
+__________________________________________________________________________
+5    Atletico_Madrid          22    9   6   7    48   41    7    33 LWDWLL - Europa Cup
+6    Manchester_United        22    9   6   7    38   35    3    33 LWDDWW - Europa Cup 
+7    West_Ham_Utd             22    9   3  10    35   45  -10    30 WWDLWW - Europa Cup
+8    Arsenal                  22    9   2  11    41   36    5    29 DWLWLL - Europa Cup
+__________________________________________________________________________
+9    Bayer_Leverkusen         22    8   5   9    38   41   -3    29 DDWLLL
+10   Tottenham_Hotspur        22    8   5   9    40   56  -16    29 LLLLLW
+11   Real_Betis               22    4   6  12    26   41  -15    18 LLDDLL
+12   Benfica                  22    4   6  12    25   40  -15    18 WDLLWD
+
+League expanding to 22 clubs next season
+Top four club qualify for Continental Cup
+5th - 8th qualify for Europa Cup
+
+
+
+
+
+
+
+
+
