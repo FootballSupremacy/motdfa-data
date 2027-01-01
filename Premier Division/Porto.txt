@@ -1,0 +1,23 @@
+Manager Name:  GARYG
+Division:  Premier Division
+Board Confidence:  70 
+Club Ownership: Billionaire Owner expects Top 6 Finish
+Team Identity:  
+
+STADIUM: Estadio do Dragao   Stadium Capacity:     35,000
+Stadium Quality: 2(Season Build)
+Stadium Atmosphere:   23 / 100
+Rating:  Quiet               ESMS HOME BONUS:      +0
+Expansion in Progress: No
+
+FACILITIES:
+Training:       3
+Youth:          4
+Academy Residence: 3(4wks construction)
+Medical:        2
+Sports Science: 1
+Scouting:       1
+Fan Engagement: 1    
+Commercial:     1
+Global Football Network: 3
+
